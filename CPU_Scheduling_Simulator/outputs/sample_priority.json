@@ -1,0 +1,85 @@
+{
+    "algorithm": "Priority",
+    "quantum": null,
+    "processes": [
+        {
+            "pid": "P1",
+            "arrival": 0,
+            "burst": 5,
+            "priority": 2,
+            "start": 0,
+            "completion": 5,
+            "turnaround": 5,
+            "waiting": 0,
+            "response": 0
+        },
+        {
+            "pid": "P2",
+            "arrival": 1,
+            "burst": 3,
+            "priority": 4,
+            "start": 19,
+            "completion": 22,
+            "turnaround": 21,
+            "waiting": 18,
+            "response": 18
+        },
+        {
+            "pid": "P3",
+            "arrival": 2,
+            "burst": 8,
+            "priority": 1,
+            "start": 5,
+            "completion": 13,
+            "turnaround": 11,
+            "waiting": 3,
+            "response": 3
+        },
+        {
+            "pid": "P4",
+            "arrival": 3,
+            "burst": 6,
+            "priority": 3,
+            "start": 13,
+            "completion": 19,
+            "turnaround": 16,
+            "waiting": 10,
+            "response": 10
+        }
+    ],
+    "gantt": [
+        {
+            "pid": "P1",
+            "start": 0,
+            "end": 5,
+            "idle": false
+        },
+        {
+            "pid": "P3",
+            "start": 5,
+            "end": 13,
+            "idle": false
+        },
+        {
+            "pid": "P4",
+            "start": 13,
+            "end": 19,
+            "idle": false
+        },
+        {
+            "pid": "P2",
+            "start": 19,
+            "end": 22,
+            "idle": false
+        }
+    ],
+    "metrics": {
+        "avg_waiting": 7.75,
+        "avg_turnaround": 13.25,
+        "avg_response": 7.75,
+        "cpu_utilization": 100.0,
+        "throughput": 0.1818,
+        "total_time": 22,
+        "busy_time": 22
+    }
+}

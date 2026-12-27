@@ -1,0 +1,80 @@
+{
+    "algorithm": "FCFS",
+    "quantum": null,
+    "processes": [
+        {
+            "pid": "P1",
+            "arrival": 2,
+            "burst": 3,
+            "priority": 1,
+            "start": 2,
+            "completion": 5,
+            "turnaround": 3,
+            "waiting": 0,
+            "response": 0
+        },
+        {
+            "pid": "P2",
+            "arrival": 10,
+            "burst": 2,
+            "priority": 1,
+            "start": 10,
+            "completion": 12,
+            "turnaround": 2,
+            "waiting": 0,
+            "response": 0
+        },
+        {
+            "pid": "P3",
+            "arrival": 11,
+            "burst": 1,
+            "priority": 1,
+            "start": 12,
+            "completion": 13,
+            "turnaround": 2,
+            "waiting": 1,
+            "response": 1
+        }
+    ],
+    "gantt": [
+        {
+            "pid": "IDLE",
+            "start": 0,
+            "end": 2,
+            "idle": true
+        },
+        {
+            "pid": "P1",
+            "start": 2,
+            "end": 5,
+            "idle": false
+        },
+        {
+            "pid": "IDLE",
+            "start": 5,
+            "end": 10,
+            "idle": true
+        },
+        {
+            "pid": "P2",
+            "start": 10,
+            "end": 12,
+            "idle": false
+        },
+        {
+            "pid": "P3",
+            "start": 12,
+            "end": 13,
+            "idle": false
+        }
+    ],
+    "metrics": {
+        "avg_waiting": 0.33,
+        "avg_turnaround": 2.33,
+        "avg_response": 0.33,
+        "cpu_utilization": 46.15,
+        "throughput": 0.2308,
+        "total_time": 13,
+        "busy_time": 6
+    }
+}
